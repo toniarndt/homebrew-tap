@@ -1,8 +1,8 @@
 class LlmStatus < Formula
   desc "Menu bar helper showing local LLM and coding agent activity"
   homepage "https://github.com/toniarndt/llm-status"
-  url "https://github.com/toniarndt/llm-status/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "fd9b78d777cbff3abf66dc86a61ec031300ccf59ecfecb557f655d93013b21f9"
+  url "https://github.com/toniarndt/llm-status/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "3c6e63ab57d8d87a257f505e5f70238538924d7f1f8cd6c53f1466d289f3a585"
   license "MIT"
 
   depends_on "go" => :build
