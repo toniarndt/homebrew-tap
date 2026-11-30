@@ -10,7 +10,7 @@ class LlmStatus < Formula
   depends_on :macos
 
   def install
-    system "go", "build", *std_go_args(ldflags: "-s -w -X main.version=v#{version}"), "./cmd/llm-status"
+    system "go", "build", *std_go_args(ldflags: "-X main.version=v#{version}"), "./cmd/llm-status"
   end
 
   service do
