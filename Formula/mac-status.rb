@@ -1,8 +1,8 @@
 class MacStatus < Formula
   desc "Menu bar helper showing CPU, RAM, GPU, network, disk and battery"
   homepage "https://github.com/toniarndt/mac-status"
-  url "https://github.com/toniarndt/mac-status/archive/refs/tags/v0.5.0.tar.gz"
-  sha256 "8d8deba9f342cb3b64e4108040c7b3a6aec154ece22bf8f71acace48da28ead5"
+  url "https://github.com/toniarndt/mac-status/archive/refs/tags/v0.5.1.tar.gz"
+  sha256 "f74196a8579352f23fd53591ed56a83fd5f7532836dd62b8b3229bec17cd1ded"
   license "MIT"
 
   depends_on "go" => :build
